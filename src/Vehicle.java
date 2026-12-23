@@ -3,6 +3,8 @@ public abstract class Vehicle {
     private String brand;
     protected int year;
 
+    private Driver driver;
+
     public Vehicle(String brand, int year) {
         if (brand == null || brand.trim().isEmpty()) {
             throw new IllegalArgumentException("Brand cannot be empty");
@@ -31,5 +33,13 @@ public abstract class Vehicle {
 
     public int getYear() {
         return year;
+    }
+
+    public Driver getDriver() {
+        return driver;
+    }
+
+    public void setDriver(Driver driver) {
+        this.driver = driver;
     }
 }
