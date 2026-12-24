@@ -7,7 +7,7 @@ public class Main {
 
         Driver d1 = new Driver("Ayagul", "270AYA");
         Driver d2 = new Driver("Botagoz", "365BTA");
-        Driver d3 = new Driver("Aidana", "676DON")
+        Driver d3 = new Driver("Aidana", "676DON");
 
         car.setDriver(d1);
         motorcycle.setDriver(d2);
@@ -29,7 +29,7 @@ public class Main {
             } else {
                 System.out.println("No driver assigned");
             }
-            System.out.println("-----");
+            System.out.println(" ");
         }
     }
 }
