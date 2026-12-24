@@ -13,16 +13,19 @@ public class Main {
         bike.setDriver(d2);
         truck.setDriver(d1);
 
+        // 4. Array of the parent type holding different child objects
         Vehicle[] vehicles = {car, bike, truck, spare};
 
+        // 5. Loop through the array
         for (Vehicle v : vehicles) {
             if (v == null) {
-                continue;
+                continue;                          // safe handling of null
             }
             v.startEngine();
             v.displayInfo();
             v.stopEngine();
 
+            // 6. Driver information, with a null check
             Driver d = v.getDriver();
             if (d != null) {
                 d.displayDriverInfo();
