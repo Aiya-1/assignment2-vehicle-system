@@ -1,15 +1,35 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        Car car = new Car("Lamborghini Veneno", 2013, 2, "Petrol");
+        Motorcycle motorcycle = new Motorcycle("Ducati", 2018, false);
+        Truck truck = new Truck("Kenworth", 1961, 36, 3);
+
+        Driver d1 = new Driver("Ayagul", "270AYA");
+        Driver d2 = new Driver("Botagoz", "365BTA");
+        Driver d3 = new Driver("Aidana", "676DON");
+
+        car.setDriver(d1);
+        motorcycle.setDriver(d2);
+        truck.setDriver(d3);
+
+        Vehicle[] vehicles = {car, motorcycle, truck};
+
+        for (Vehicle v : vehicles) {
+            if (v == null) {
+                continue;
+            }
+            v.startEngine();
+            v.displayInfo();
+            v.stopEngine();
+
+            Driver d = v.getDriver();
+            if (d != null) {
+                d.displayDriverInfo();
+            } else {
+                System.out.println("No driver assigned");
+            }
+            System.out.println(" ");
         }
     }
 }
