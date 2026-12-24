@@ -2,18 +2,18 @@ public class Main {
     public static void main(String[] args) {
 
         Car car = new Car("Lamborghini Veneno", 2013, 2, "Petrol");
-        Motorcycle bike = new Motorcycle("Ducati", 2018, false);
+        Motorcycle motorcycle = new Motorcycle("Ducati", 2018, false);
         Truck truck = new Truck("Kenworth", 1961, 36, 3);
-        Car spare = new Car("Tesla", 2023, 4, "All-electric");   // no driver on purpose
 
         Driver d1 = new Driver("Ayagul", "270AYA");
         Driver d2 = new Driver("Botagoz", "365BTA");
+        Driver d3 = new Driver("Aidana", "676DON")
 
         car.setDriver(d1);
-        bike.setDriver(d2);
-        truck.setDriver(d1);
+        motorcycle.setDriver(d2);
+        truck.setDriver(d3);
 
-        Vehicle[] vehicles = {car, bike, truck, spare};
+        Vehicle[] vehicles = {car, motorcycle, truck};
 
         for (Vehicle v : vehicles) {
             if (v == null) {
