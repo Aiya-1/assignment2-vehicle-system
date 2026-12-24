@@ -1,31 +1,28 @@
 public class Main {
     public static void main(String[] args) {
 
-        Car car = new Car("Toyota", 2022, 4, "Petrol");
-        Motorcycle bike = new Motorcycle("Yamaha", 2020, false);
-        Truck truck = new Truck("Volvo", 2019, 12.5, 3);
-        Car spare = new Car("Honda", 2021, 2, "Hybrid");   // no driver on purpose
+        Car car = new Car("Lamborghini Veneno", 2013, 2, "Petrol");
+        Motorcycle bike = new Motorcycle("Ducati", 2018, false);
+        Truck truck = new Truck("Kenworth", 1961, 36, 3);
+        Car spare = new Car("Tesla", 2023, 4, "All-electric");   // no driver on purpose
 
-        Driver d1 = new Driver("Aigerim", "KZ-1001");
-        Driver d2 = new Driver("Timur", "KZ-2002");
+        Driver d1 = new Driver("Ayagul", "270AYA");
+        Driver d2 = new Driver("Botagoz", "365BTA");
 
         car.setDriver(d1);
         bike.setDriver(d2);
         truck.setDriver(d1);
 
-        // 4. Array of the parent type holding different child objects
         Vehicle[] vehicles = {car, bike, truck, spare};
 
-        // 5. Loop through the array
         for (Vehicle v : vehicles) {
             if (v == null) {
-                continue;                          // safe handling of null
+                continue;
             }
             v.startEngine();
             v.displayInfo();
             v.stopEngine();
 
-            // 6. Driver information, with a null check
             Driver d = v.getDriver();
             if (d != null) {
                 d.displayDriverInfo();
